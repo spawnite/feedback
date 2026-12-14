@@ -1,0 +1,37 @@
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Everything you post here is public. Leave out keys, tokens, email addresses, other people's names and any game you have not released, and send those to creators@spawnite.com instead.
+
+              Search [Q&A](https://github.com/spawnite/feedback/discussions/categories/q-a) and the [docs](https://wiki.spawnite.com/) first. If something does not work as the docs say, [report a bug](https://github.com/spawnite/feedback/issues/new/choose) instead.
+    - type: textarea
+      id: goal
+      attributes:
+          label: What you are trying to do
+      validations:
+          required: true
+    - type: textarea
+      id: tried
+      attributes:
+          label: What you tried
+          description: The code, the commands or the docs pages you used, and what happened.
+      validations:
+          required: true
+    - type: input
+      id: cli-version
+      attributes:
+          label: Spawnite cli version
+          description: What `spawnite --version` prints.
+          placeholder: 0.2.0
+    - type: input
+      id: engine-version
+      attributes:
+          label: Engine version
+          description: The version of `@spawnite/engine` in your game's `package.json`.
+          placeholder: 0.2.0
+    - type: input
+      id: environment
+      attributes:
+          label: Operating system, Node version and browser
+          placeholder: Windows 11, Node 24.1.0, Firefox 133

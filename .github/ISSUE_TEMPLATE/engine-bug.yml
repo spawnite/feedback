@@ -1,0 +1,95 @@
+name: Engine or game runtime bug
+description: The engine, or a game built on it, does not work as the docs say, in a browser, on a device or headless.
+labels:
+    - bug
+    - engine
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Everything you post here is public. Leave out keys, tokens, email addresses, other people's names and any game you have not released, and send those to creators@spawnite.com instead. Report a security problem to creators@spawnite.com too, never in an issue.
+
+              Search the [open and closed issues](https://github.com/spawnite/feedback/issues?q=is%3Aissue) and the [known issues](https://wiki.spawnite.com/learn/known-issues/) first, by the symptom and the error's text. If the bug is there, add a thumbs-up (👍) reaction to it, and comment only with new evidence.
+
+              Give the issue a title that names the symptom, such as "A character falls through a moving platform in Safari".
+    - type: input
+      id: cli-version
+      attributes:
+          label: Spawnite cli version
+          description: What `spawnite --version` prints.
+          placeholder: 0.2.0
+      validations:
+          required: true
+    - type: input
+      id: engine-version
+      attributes:
+          label: Engine version
+          description: The version of `@spawnite/engine` in your game's `package.json`.
+          placeholder: 0.2.0
+      validations:
+          required: true
+    - type: dropdown
+      id: runtime
+      attributes:
+          label: Where it happens
+          description: Pick every place you saw it.
+          multiple: true
+          options:
+              - A browser on a desktop or laptop
+              - A browser on a phone or tablet
+              - Headless, in a test or a spawnite play run
+              - The game's room, with more than one player
+              - The published game on Spawnite
+      validations:
+          required: true
+    - type: input
+      id: environment
+      attributes:
+          label: Browser, device and operating system
+          description: For headless, the operating system and what `node --version` prints.
+          placeholder: Chrome 131 on Windows 11
+      validations:
+          required: true
+    - type: textarea
+      id: steps
+      attributes:
+          label: Steps to reproduce
+          description: The fewest steps, or the smallest project, that show the bug.
+          placeholder: |
+              1. Create a game with `spawnite create`.
+              2. Add a moving platform.
+              3. Jump onto it.
+      validations:
+          required: true
+    - type: textarea
+      id: expected
+      attributes:
+          label: What you expected
+      validations:
+          required: true
+    - type: textarea
+      id: actual
+      attributes:
+          label: What happened
+          description: Include the error's text, cut to the lines that matter.
+      validations:
+          required: true
+    - type: dropdown
+      id: frequency
+      attributes:
+          label: How often it happens
+          options:
+              - Every time
+              - Sometimes
+              - Once
+    - type: input
+      id: last-working
+      attributes:
+          label: Last version that worked
+          description: Leave it empty if you do not know.
+    - type: textarea
+      id: more
+      attributes:
+          label: Anything else
+          description: |
+              `spawnite bugreport` writes a folder that reproduces the failure, and sends nothing. Attach it here as a `.zip` file of at most 25 MB, and only after you have read what it holds and agree to make it public. Otherwise, send it to creators@spawnite.com.

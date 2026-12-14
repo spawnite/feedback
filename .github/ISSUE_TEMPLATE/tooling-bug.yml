@@ -1,0 +1,88 @@
+name: Cli, MCP or creator platform bug
+description: The spawnite cli, the MCP server, the creator site, publishing or the creator portal does not work as the docs say.
+labels:
+    - bug
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Everything you post here is public. Leave out keys, tokens, email addresses, account details, other people's names and any game you have not released, and send those to creators@spawnite.com instead. Report a security problem to creators@spawnite.com too, never in an issue.
+
+              Search the [open and closed issues](https://github.com/spawnite/feedback/issues?q=is%3Aissue) and the [known issues](https://wiki.spawnite.com/learn/known-issues/) first, by the symptom and the error's text. If the bug is there, add a thumbs-up (👍) reaction to it, and comment only with new evidence.
+
+              Give the issue a title that names the symptom, such as "spawnite publish stops at the upload step".
+    - type: dropdown
+      id: surface
+      attributes:
+          label: What it affects
+          options:
+              - The spawnite cli
+              - The MCP server or one of its tools
+              - The creator site
+              - Publishing a game
+              - The creator portal
+              - Something else
+      validations:
+          required: true
+    - type: input
+      id: cli-version
+      attributes:
+          label: Spawnite cli version
+          description: What `spawnite --version` prints.
+          placeholder: 0.2.0
+      validations:
+          required: true
+    - type: input
+      id: engine-version
+      attributes:
+          label: Engine version
+          description: The version of `@spawnite/engine` in your game's `package.json`. Write "none" if there is no game yet.
+          placeholder: 0.2.0
+      validations:
+          required: true
+    - type: input
+      id: environment
+      attributes:
+          label: Operating system, Node version and browser
+          description: What `node --version` prints, and the browser for the creator site or the portal.
+          placeholder: macOS 15, Node 24.1.0, Chrome 131
+      validations:
+          required: true
+    - type: textarea
+      id: command
+      attributes:
+          label: Command or tool
+          description: The command you ran, or the MCP tool you called with its input. Replace any key, token or private path with `<redacted>`.
+          placeholder: spawnite publish --project ./my-game
+      validations:
+          required: true
+    - type: textarea
+      id: steps
+      attributes:
+          label: Steps to reproduce
+          description: The fewest steps that show the bug.
+      validations:
+          required: true
+    - type: textarea
+      id: expected
+      attributes:
+          label: What you expected
+      validations:
+          required: true
+    - type: textarea
+      id: actual
+      attributes:
+          label: What happened
+          description: Include the error's text, cut to the lines that matter.
+      validations:
+          required: true
+    - type: input
+      id: last-working
+      attributes:
+          label: Last version that worked
+          description: Leave it empty if you do not know.
+    - type: textarea
+      id: more
+      attributes:
+          label: Anything else
+          description: Attach a log or a diagnostic file only after you have read it and agree to make it public. Otherwise, send it to creators@spawnite.com.

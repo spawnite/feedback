@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+    - name: Write to us privately
+      url: https://github.com/spawnite/feedback#write-to-us-privately
+      about: For account details, an unreleased game, large diagnostics, a security problem or no GitHub account, write to creators@spawnite.com. Everything posted here is public.
+    - name: Ask a question
+      url: https://github.com/spawnite/feedback/discussions/categories/q-a
+      about: Ask how to do something in Q&A. Search the answered questions first.
+    - name: Suggest an idea
+      url: https://github.com/spawnite/feedback/discussions/categories/ideas
+      about: Propose a feature or a change in Ideas. Search first, and upvote an idea that is already there.

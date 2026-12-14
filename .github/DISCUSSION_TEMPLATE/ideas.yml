@@ -1,0 +1,31 @@
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Everything you post here is public. Leave out keys, tokens, email addresses, other people's names and any game you have not released, and send those to creators@spawnite.com instead.
+
+              Search [Ideas](https://github.com/spawnite/feedback/discussions/categories/ideas) first. If the idea is there, upvote it, and comment only with a new use or a new consequence.
+    - type: textarea
+      id: goal
+      attributes:
+          label: What you want to make or do
+          description: The game, the feature or the step you are working on.
+      validations:
+          required: true
+    - type: textarea
+      id: obstacle
+      attributes:
+          label: What stands in the way today
+          description: What the engine, the tools or the site do now, and why that falls short.
+      validations:
+          required: true
+    - type: textarea
+      id: workaround
+      attributes:
+          label: How you work around it now
+          description: Leave it empty if there is no workaround.
+    - type: textarea
+      id: example
+      attributes:
+          label: An example
+          description: A short example of how it would look or work, such as code, a command or another engine's feature.

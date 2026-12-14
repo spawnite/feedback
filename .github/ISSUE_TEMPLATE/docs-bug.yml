@@ -1,0 +1,57 @@
+name: Documentation bug
+description: A docs page is wrong, unclear or missing what you needed, or one of its examples does not work.
+labels:
+    - docs
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Everything you post here is public. Leave out keys, tokens, email addresses, other people's names and any game you have not released, and send those to creators@spawnite.com instead.
+
+              Search the [open and closed issues](https://github.com/spawnite/feedback/issues?q=is%3Aissue) first, by the page and the words that are wrong. If the problem is there, add a thumbs-up (👍) reaction to it, and comment only with new evidence.
+    - type: input
+      id: page
+      attributes:
+          label: Page address
+          description: The page's address, with its section's anchor if there is one.
+          placeholder: https://wiki.spawnite.com/learn/upgrading/#what-a-release-may-change
+      validations:
+          required: true
+    - type: dropdown
+      id: problem
+      attributes:
+          label: What is wrong
+          options:
+              - It says something that is not true
+              - It leaves out something I needed
+              - It is unclear
+              - An example does not work
+              - A link is broken
+      validations:
+          required: true
+    - type: textarea
+      id: details
+      attributes:
+          label: What the page says, and what is true
+          description: Quote the words that are wrong or unclear.
+      validations:
+          required: true
+    - type: textarea
+      id: tried
+      attributes:
+          label: What you were trying to do
+    - type: textarea
+      id: would-help
+      attributes:
+          label: What would have let you go on
+          description: The answer you were looking for, or the wording you would suggest.
+    - type: input
+      id: cli-version
+      attributes:
+          label: Spawnite cli version
+          description: What `spawnite --version` prints. Leave it empty if you have not installed it.
+    - type: input
+      id: engine-version
+      attributes:
+          label: Engine version
+          description: The version of `@spawnite/engine` in your game's `package.json`, if you have a game.

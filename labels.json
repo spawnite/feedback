@@ -1,0 +1,57 @@
+[
+    {
+        "name": "bug",
+        "color": "d73a4a",
+        "description": "Something does not work as the docs say it should"
+    },
+    {
+        "name": "docs",
+        "color": "0075ca",
+        "description": "A docs page is wrong, unclear or missing something"
+    },
+    {
+        "name": "engine",
+        "color": "5319e7",
+        "description": "The engine, or a game's runtime in the browser, on a device or headless"
+    },
+    {
+        "name": "cli",
+        "color": "1d76db",
+        "description": "The spawnite command"
+    },
+    {
+        "name": "mcp",
+        "color": "0e8a16",
+        "description": "The MCP server and its tools"
+    },
+    {
+        "name": "creator-portal",
+        "color": "c5def5",
+        "description": "The creator site, publishing and the creator portal"
+    },
+    {
+        "name": "needs-info",
+        "color": "fbca04",
+        "description": "Waiting for details from the reporter"
+    },
+    {
+        "name": "confirmed",
+        "color": "b60205",
+        "description": "The maintainers reproduced it"
+    },
+    {
+        "name": "known-issue",
+        "color": "f9d0c4",
+        "description": "A confirmed fault, with a workaround in the issue"
+    },
+    {
+        "name": "planned",
+        "color": "006b75",
+        "description": "Accepted for a future release, with no date set"
+    },
+    {
+        "name": "duplicate",
+        "color": "cfd3d7",
+        "description": "Reported in another issue, which a comment links"
+    }
+]
